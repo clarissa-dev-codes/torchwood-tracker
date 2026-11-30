@@ -32,9 +32,27 @@
 
         <button id="scan-btn">INITIATE DEEP SPACE SCAN</button>
 
+        <!-- ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬ ♥ The Radar container ♥ ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬ -->
+        <div class="radar-screen">
+            <div class="radar" id="radar-screen">
+                <div class="radar-sweep"></div>
+                <div class="radar-ring ring-1"></div>
+                <div class="radar-ring ring-2"></div>
+                <div class="radar-crosshair-x"></div>
+                <div class="radar-crosshair-y"></div>
+                <div class="radar-earth" title="Earth // Sector 001"></div>
+                <div id="radar-blips"></div>
+            </div>
+             <p class="radar-caption">ORBITAL PROXIMITY RADAR // EARTH AT CENTER</p>
+        </div>
+        
+
         <div id="results-container"></div>
     </div>
 
     <script src="app.js"></script>
+
+    <!-- ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬ ♥ for the visitor counter ♥ ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬ -->
+    <script src="visitor-counter.js"></script>  
 </body>
 </html>
