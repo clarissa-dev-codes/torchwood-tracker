@@ -2,7 +2,7 @@
 
 A browser-based *Doctor Who* themed orbital monitoring terminal powered by real-time telemetry from NASA's Near-Earth Object Web Service (NeoWs) API.
 
-**Live Demo:** https://clarissa-dev-codes.github.io/torchwood-tracker/
+[**Live Demo here**](https://clarissa-dev-codes.github.io/torchwood-tracker/)
 
 ## Overview
 
